@@ -4,7 +4,7 @@ This Docker image provides everything you need to set up a Nuxt application. Wit
 
 Following packages are included:
 
- - Node (26.15.0 LTS)
+ - Node (26.15.1 LTS)
  - Alpine (3.24)
  - npm (11.21.3, with the compatible tar 7.5.24 security patch)
 

@@ -3,7 +3,7 @@ set -eu
 IMAGE=${1:-local/prowect-nuxt:node26-arm64}
 APP=${2:-}
 PLATFORM=${PLATFORM:-linux/arm64}
-EXPECTED_NODE_VERSION=${EXPECTED_NODE_VERSION:-v26.15.0}
+EXPECTED_NODE_VERSION=${EXPECTED_NODE_VERSION:-v26.15.1}
 SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 NAME=prowect-nuxt-test-$$
 DERIVED=local/prowect-nuxt-test:$$
